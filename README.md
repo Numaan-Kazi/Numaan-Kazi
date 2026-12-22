@@ -1,17 +1,13 @@
 ### Hi, I'm Numaan Kazi 👋
 
-I'm a Software Engineer at **Apsis Solutions Ltd**, with hands-on experience in developing web applications using modern frontend and backend technologies.
-
-My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along with backend development using **Node.js, Express.js, and PostgreSQL**.
+I'm a Software Engineer at **Apsis Solutions Ltd**, experienced in building web applications using modern frontend and backend technologies.
 
 - 💼 Associate Software Engineer at Apsis Solutions Ltd.
-- ⚛️ Frontend development with React.js, Next.js, and Angular.
-- 🔧 Backend development with Node.js and Express.js.
-- 🗄️ Database management using PostgreSQL and MySQL.
-- 🔐 Authentication, Google OAuth, and Role-Based Access Control.
-- 🚀 Building BalanceGrid, a full-stack personal finance application.
-- 📈 Developing enterprise HRMS modules and assessment workflows.
-- 📚 Continuously learning and improving my software engineering skills.
+- ⚛️ React.js, Next.js, Angular, and TypeScript.
+- 🔧 Node.js, Express.js, PostgreSQL, and MySQL.
+- 🔐 Google OAuth, Authentication, and RBAC.
+- 🚀 Building full-stack applications like BalanceGrid.
+- 📈 Developing enterprise HRMS modules and workflows.
 
 ---
 
