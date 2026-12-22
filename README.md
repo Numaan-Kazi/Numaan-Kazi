@@ -1,7 +1,4 @@
 ### Hi, I'm Numaan Kazi 👋
----
-
-## 👨‍💻 About Me
 
 I'm a Software Engineer at **Apsis Solutions Ltd**, with hands-on experience in developing web applications using modern frontend and backend technologies.
 
