@@ -21,12 +21,25 @@ My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along
 - 📚 Continuously learning and improving my software engineering skills.
 
 ---
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Numaan-Kazi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/numaan-kazi-284894431/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:numaankazi145@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nk.__014)
+
+📍 Pune, India
+
+---
+
+
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
 ---
-# 📊 GitHub Stats:
+## 📊 GitHub Stats:
 
 <div align="center">
 <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Numaan-Kazi&theme=radical">
@@ -38,10 +51,6 @@ My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Numaan-Kazi&theme=radical">
 
 </div>
-
-
-
-
 
 ---
 
@@ -209,16 +218,7 @@ July 2022 – April 2025
 
 ---
 
-## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Numaan-Kazi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/numaan-kazi-284894431/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:numaankazi145@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nk.__014)
-
-📍 Pune, India
-
----
 
 ### ⭐ Thanks for visiting my profile!
 
