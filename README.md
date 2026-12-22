@@ -24,6 +24,10 @@ I enjoy transforming business requirements into practical software solutions, bu
 - 📚 Continuously learning and improving my software engineering skills.
 
 ---
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 
 ## 🛠️ Technical Skills
 
@@ -181,6 +185,10 @@ A responsive e-commerce application featuring dynamic product listings, authenti
 ![GitHub Streak](https://streak-stats.demolab.com?user=Numaan-Kazi&theme=tokyonight&hide_border=true)
 
 ---
+
+
+
+
 
 ## 🎓 Education
 
