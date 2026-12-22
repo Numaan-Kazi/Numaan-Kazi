@@ -1,8 +1,4 @@
 ### Hi, I'm Numaan Kazi 👋
-
-Full-Stack Software Engineer
-
-
 ---
 
 ## 👨‍💻 About Me
