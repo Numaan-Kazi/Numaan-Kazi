@@ -29,13 +29,11 @@ My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along
 # 📊 GitHub Stats:
 
 <div align="center">
-
 <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Numaan-Kazi&theme=radical">
 <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Numaan-Kazi&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Numaan-Kazi&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Numaan-Kazi&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Numaan-Kazi&theme=radical&utcOffset=8">
-
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Numaan-Kazi&theme=radical&hide_border=false&layout=compact&langs_count=8" alt="Most Used Programming Languages" />
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Numaan-Kazi&theme=radical">
 
@@ -44,8 +42,8 @@ My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along
 
 
 
-</div><br>
-----
+
+---
 
 
 ## 🛠️ Technical Skills
