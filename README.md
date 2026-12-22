@@ -1,6 +1,6 @@
 ### Hi, I'm Numaan Kazi 👋
 
-I'm a Software Engineer at **Apsis Solutions Ltd**, experienced in building web applications using modern frontend and backend technologies.
+Software Engineer with professional experience at **Apsis Solutions Ltd**, building web applications using modern frontend and backend technologies.
 
 - 💻 React.js, Next.js, Angular, and TypeScript.
 - 🔧 Node.js, Express.js, PostgreSQL, and MySQL.
