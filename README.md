@@ -2,8 +2,7 @@
 
 I'm a Software Engineer at **Apsis Solutions Ltd**, experienced in building web applications using modern frontend and backend technologies.
 
-- 💼 Associate Software Engineer at Apsis Solutions Ltd.
-- ⚛️ React.js, Next.js, Angular, and TypeScript.
+- 💻 React.js, Next.js, Angular, and TypeScript.
 - 🔧 Node.js, Express.js, PostgreSQL, and MySQL.
 - 🔐 Google OAuth, Authentication, and RBAC.
 - 🚀 Building full-stack applications like BalanceGrid.
