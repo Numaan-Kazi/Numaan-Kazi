@@ -12,8 +12,6 @@ I'm a Software Engineer at **Apsis Solutions Ltd**, with hands-on experience in 
 
 My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along with backend development using **Node.js, Express.js, and PostgreSQL**.
 
-I enjoy transforming business requirements into practical software solutions, building reusable components, integrating REST APIs, and developing maintainable application architectures.
-
 - 💼 Associate Software Engineer at Apsis Solutions Ltd.
 - ⚛️ Frontend development with React.js, Next.js, and Angular.
 - 🔧 Backend development with Node.js and Express.js.
