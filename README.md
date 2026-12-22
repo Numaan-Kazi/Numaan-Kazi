@@ -107,27 +107,6 @@ My primary expertise is in **React.js, Next.js, Angular, and TypeScript**, along
 
 ---
 
-## 💼 Professional Experience
-
-### Associate Software Engineer — Apsis Solutions Ltd
-
-**September 2026 – Present | Pune, India**
-
-- Build and maintain web applications using React.js, Next.js, and TypeScript.
-- Integrate REST APIs and manage asynchronous data using TanStack Query.
-- Develop reusable components and responsive user interfaces.
-- Collaborate with product, design, and engineering teams.
-- Contribute to backend development tasks and full-stack application workflows.
-
-### Software Engineering Intern — Apsis Solutions Ltd
-
-**February 2026 – August 2026**
-
-- Developed and maintained responsive user interfaces using React.js.
-- Worked with Git-based workflows for version control and code collaboration.
-
----
-
 ## 🚀 Featured Projects
 
 ### 1. BalanceGrid — Personal Finance Management Application
